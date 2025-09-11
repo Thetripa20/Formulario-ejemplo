@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Encuesta - Provisiones Juan-k</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="form-container">
+    <h2>Encuesta de Satisfacción</h2>
+    <p class="intro">Gracias por elegir <strong>Provisiones Juan-k</strong>.  
+    Tu opinión nos ayuda a mejorar nuestro servicio.</p>
+
+    <form id="miFormulario">
+      <!-- Preguntas cerradas -->
+      <label>1. ¿Con qué frecuencia visitas Provisiones Juan-k?</label>
+      <select name="frecuencia" required>
+        <option value="">Selecciona...</option>
+        <option>Diario</option>
+        <option>Varias veces por semana</option>
+        <option>Una vez por semana</option>
+        <option>Ocasionalmente</option>
+      </select>
+
+      <label>2. ¿Cómo calificarías la atención recibida?</label>
+      <input type="radio" name="atencion" value="Excelente"> Excelente
+      <input type="radio" name="atencion" value="Buena"> Buena
+      <input type="radio" name="atencion" value="Regular"> Regular
+      <input type="radio" name="atencion" value="Mala"> Mala
+
+      <label>3. ¿Qué tan satisfecho estás con la variedad de productos?</label>
+      <select name="variedad" required>
+        <option value="">Selecciona...</option>
+        <option>Muy satisfecho</option>
+        <option>Satisfecho</option>
+        <option>Poco satisfecho</option>
+        <option>Insatisfecho</option>
+      </select>
+
+      <label>4. ¿Los precios te parecen justos?</label>
+      <input type="radio" name="precios" value="Si"> Sí
+      <input type="radio" name="precios" value="No"> No
+
+      <label>5. ¿Cómo calificas la limpieza y organización del local?</label>
+      <select name="limpieza">
+        <option>Excelente</option>
+        <option>Buena</option>
+        <option>Regular</option>
+        <option>Mala</option>
+      </select>
+
+      <!-- Preguntas abiertas -->
+      <label>6. ¿Qué producto compras con más frecuencia en Provisiones Juan-k?</label>
+      <input type="text" name="producto_frecuente">
+
+      <label>7. ¿Qué producto te gustaría que agregáramos al minimarket?</label>
+      <input type="text" name="producto_nuevo">
+
+      <label>8. ¿Qué es lo que más valoras de nuestro minimarket?</label>
+      <textarea name="valor"></textarea>
+
+      <label>9. ¿Cuál ha sido tu mejor experiencia en Provisiones Juan-k?</label>
+      <textarea name="experiencia"></textarea>
+
+      <label>10. Déjanos un comentario o sugerencia adicional:</label>
+      <textarea name="comentario"></textarea>
+
+      <button type="submit">Enviar Encuesta</button>
+    </form>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
